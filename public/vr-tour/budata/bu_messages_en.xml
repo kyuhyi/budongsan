@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<krpano>
+
+<!-- ************************ -->
+<!--         Messages         -->
+<!-- ************************ -->
+
+  <data name="en_project_title"><![CDATA[bu]]></data>
+
+
+
+  <data name="en_pano39_title"><![CDATA[Layer-0]]></data>
+  <data name="en_spotpoint41_tooltip"><![CDATA[이동하기]]></data>
+
+
+  <data name="en_pano10_title"><![CDATA[Layer-1]]></data>
+  <data name="en_spotpoint20_tooltip"><![CDATA[이동하기]]></data>
+  <data name="en_spotpoint21_tooltip"><![CDATA[이동하기]]></data>
+
+
+  <data name="en_pano11_title"><![CDATA[Layer-2]]></data>
+  <data name="en_spotpoint22_tooltip"><![CDATA[이동하기]]></data>
+  <data name="en_spotpoint23_tooltip"><![CDATA[이동하기]]></data>
+  <data name="en_spotpoint26_tooltip"><![CDATA[이동하기]]></data>
+
+
+  <data name="en_pano12_title"><![CDATA[Layer-3]]></data>
+  <data name="en_spotpoint27_tooltip"><![CDATA[이동하기]]></data>
+  <data name="en_spotpoint29_tooltip"><![CDATA[이동하기]]></data>
+  <data name="en_spotvideo38_tooltip"><![CDATA[상가다이찌 투자연구소]]></data>
+
+
+  <data name="en_pano13_title"><![CDATA[Layer-4]]></data>
+  <data name="en_spotpoint24_tooltip"><![CDATA[이동하기]]></data>
+  <data name="en_spotpoint25_tooltip"><![CDATA[이동하기]]></data>
+
+
+
+
+
+
+  <data name="en_controlBar_classicprevSceneTip"><![CDATA[Previous panorama]]></data>
+  <data name="en_controlBar_classicnextSceneTip"><![CDATA[Next panorama]]></data>
+  <data name="en_controlBar_classicmoveLeftTip"><![CDATA[Move left]]></data>
+  <data name="en_controlBar_classicmoveRightTip"><![CDATA[Move right]]></data>
+  <data name="en_controlBar_classichomeTip"><![CDATA[Home]]></data>
+  <data name="en_controlBar_classicopenFsTip"><![CDATA[Enter fullscreen]]></data>
+  <data name="en_controlBar_classiccloseFsTip"><![CDATA[Exit fullscreen]]></data>
+  <data name="en_controlBar_classicautorotateOnTip"><![CDATA[Start autorotation]]></data>
+  <data name="en_controlBar_classicautorotateOffTip"><![CDATA[Stop autorotation]]></data>
+  <data name="en_controlBar_classicsoundsOnTip"><![CDATA[Start sounds]]></data>
+  <data name="en_controlBar_classicsoundsOffTip"><![CDATA[Stop sounds]]></data>
+  <data name="en_controlBar_classicshowSpotsTip"><![CDATA[Show hotspots]]></data>
+  <data name="en_controlBar_classichideSpotsTip"><![CDATA[Hide hotspots]]></data>
+  <data name="en_controlBar_classicgyroOnTip"><![CDATA[Enable gyroscope]]></data>
+  <data name="en_controlBar_classicgyroOffTip"><![CDATA[Disable gyroscope]]></data>
+  <data name="en_projectionMenumenutitlelabel"><![CDATA[Projections]]></data>
+  <data name="en_projectionMenunormallabel"><![CDATA[스타일보기]]></data>
+  <data name="en_projectionMenufisheyelabel"><![CDATA[Fisheye View]]></data>
+  <data name="en_projectionMenuarchitecturallabel"><![CDATA[Architectural View]]></data>
+  <data name="en_projectionMenustereographiclabel"><![CDATA[Stereographic View]]></data>
+  <data name="en_projectionMenupanninilabel"><![CDATA[Pannini View]]></data>
+  <data name="en_projectionMenulittleplanetlabel"><![CDATA[Little Planet View]]></data>
+  <data name="en_projectionMenufisheyeballlabel"><![CDATA[Fisheye Ball View]]></data>
+  <data name="en_logowebsiteurl"><![CDATA[https://daizzi.vercel.app/]]></data>
+  <data name="en_logotooltipText"><![CDATA[광장부동산 홈페이지]]></data>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</krpano>
